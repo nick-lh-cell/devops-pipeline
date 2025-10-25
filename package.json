@@ -1,0 +1,13 @@
+{
+  "name": "devops-pipeline",
+  "version": "1.0.0",
+  "main": "demo.js",
+  "scripts": {
+    "dev": "node demo.js",
+    "test": "node test.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": ""
+}
